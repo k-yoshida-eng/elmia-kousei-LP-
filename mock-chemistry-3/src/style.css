@@ -1,0 +1,59 @@
+@page { size: A4; margin: 16mm 18mm 18mm 18mm; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: "IPAPMincho", "IPAMincho", serif; font-size: 10.5pt; line-height: 1.85; -webkit-print-color-adjust: exact; }
+.g { font-family: "IPAGothic", "IPAゴシック", sans-serif; }
+sub, sup { font-size: 68%; line-height: 0; }
+.pb { break-before: page; }
+.nobreak { break-inside: avoid; }
+
+/* 大問見出し */
+.dai { margin: 0 0 4mm; font-family: "IPAGothic", sans-serif; }
+.dai .t { font-size: 15pt; font-weight: bold; letter-spacing: .05em; margin-right: 1em; }
+.dai .s { font-family: "IPAMincho", serif; font-size: 10.5pt; }
+.haiten { float: right; font-family: "IPAMincho", serif; }
+
+/* 小問 */
+.q { margin: 0 0 5mm; }
+.qh { font-family: "IPAGothic", sans-serif; font-weight: bold; margin-right: .6em; }
+.sub-q { margin: 2.5mm 0 0 1.2em; }
+.sub-q .qh { margin-left: -1.2em; }
+.ind { padding-left: 1.2em; }
+.lead { text-indent: 1em; margin: 0 0 2mm; }
+
+/* 解答番号ボックス */
+.box { display: inline-block; min-width: 2.1em; height: 1.45em; line-height: 1.4em; border: 1.1px solid #000; text-align: center; font-family: "IPAGothic", sans-serif; font-weight: bold; font-size: 10pt; padding: 0 .25em; margin: 0 .2em; vertical-align: -0.2em; }
+
+/* 選択肢 */
+ol.opts { list-style: none; margin: 1.5mm 0 0 1.2em; padding: 0; }
+ol.opts li { padding-left: 1.6em; text-indent: -1.6em; margin: .4mm 0; }
+.opts-grid { display: grid; grid-template-columns: repeat(3, 1fr); margin: 1.5mm 0 0 1.2em; }
+.opts-grid.c5 { grid-template-columns: repeat(5, 1fr); }
+.opts-grid.c4 { grid-template-columns: repeat(4, 1fr); }
+.opts-grid.c2 { grid-template-columns: repeat(2, 1fr); }
+
+/* 組合せ表 */
+table.combo { border-collapse: collapse; margin: 2mm 0 0 2.4em; }
+table.combo th, table.combo td { border-top: 1px solid #000; border-bottom: 1px solid #000; padding: .6mm 4mm; text-align: center; font-weight: normal; }
+table.combo th { border-bottom: 1.4px solid #000; }
+table.combo td:first-child, table.combo th:first-child { text-align: left; padding-left: 1mm; }
+table.data { border-collapse: collapse; margin: 2mm auto; }
+table.data th, table.data td { border: 1px solid #000; padding: .8mm 4mm; text-align: center; font-weight: normal; }
+
+.eq { margin: 1.5mm 0 1.5mm 2.4em; }
+.eq .no { display: inline-block; width: 2.6em; }
+.fig { text-align: center; margin: 2mm 0; }
+.cap { font-size: 9.5pt; text-align: center; }
+.note { font-size: 9.5pt; }
+.right { text-align: right; }
+.center { text-align: center; }
+.next { text-align: center; margin-top: 8mm; font-family: "IPAGothic", sans-serif; font-size: 10pt; }
+.dialog { margin: 1mm 0 1mm 1.2em; }
+.dialog p { margin: .5mm 0; padding-left: 4.2em; text-indent: -4.2em; }
+.frame { border: 1px solid #000; padding: 2mm 4mm; margin: 2mm 0 2mm 1.2em; }
+.fr { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; line-height: 1.2; margin: 0 .1em; }
+.fr > span:first-child { border-bottom: 1px solid #000; padding: 0 .15em; }
+.rt { border-top: 1px solid #000; padding: 0 .1em; }
+.opts-grid.f { row-gap: 2mm; align-items: center; }
+.graphs { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 6mm; margin: 2mm 0 0 1.2em; }
+.graphs.g4 { grid-template-columns: repeat(4, 1fr); gap: 2mm 3mm; }
